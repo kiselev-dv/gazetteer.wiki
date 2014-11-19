@@ -6,4 +6,4 @@
 
 [Gazetteer](Gazetteer) - это генератор адресного индекса по данным OpenStreetMap
 
-GazetteerWeb - это веб API для поиска по адресному индексу.
+[GazetteerWeb](GazetteerWeb) - это веб API для поиска по адресному индексу подготовленному при помощи Gazetteer.
